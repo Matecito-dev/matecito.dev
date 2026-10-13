@@ -19,6 +19,7 @@ La oferta detallada de landing pages comienza en **$50.000 ARS** e incluye una p
 ### Proyectos propios
 
 - **Zezen** (`https://www.zezen.app`): plataforma de entrenamiento para organizar rutinas, registrar actividad y seguir el progreso, solo o junto a un gimnasio.
+- **Vivi Pehuajó** (`https://www.vivipehuajo.ar/`): guía local con información útil y actualizada para vivir, visitar y trabajar en Pehuajó; reúne agenda, comercios y contenidos por tema, con fuentes claras.
 
 ## Estructura del sitio
 
@@ -28,7 +29,7 @@ La oferta detallada de landing pages comienza en **$50.000 ARS** e incluye una p
 | `/studio` | Resumen de los servicios digitales |
 | `/landing-pages` | Oferta, alcance, proceso y preguntas frecuentes |
 | `/commerce` | Presentación de Commerce, en preparación |
-| `/proyectos` | Proyectos propios de Matecito, hoy Zezen |
+| `/proyectos` | Proyectos propios de Matecito: Zezen y Vivi Pehuajó |
 | `/privacidad` | Políticas de privacidad de las aplicaciones |
 
 ## Contacto

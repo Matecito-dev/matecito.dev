@@ -10,7 +10,7 @@ Matecito es una marca independiente con tres áreas: Studio, Commerce y Proyecto
 - [Studio](https://matecito.dev/studio): Servicios digitales para profesionales, comercios y emprendimientos
 - [Landing pages](https://matecito.dev/landing-pages): Oferta, precio, alcance y preguntas frecuentes
 - [Commerce](https://matecito.dev/commerce): Área en preparación; aún no tiene catálogo público
-- [Proyectos propios](https://matecito.dev/proyectos): Proyectos creados en Matecito, hoy Zezen
+- [Proyectos propios](https://matecito.dev/proyectos): Zezen y Vivi Pehuajó, proyectos creados en Matecito
 - [Privacidad](https://matecito.dev/privacidad): Políticas de privacidad de las aplicaciones
 
 ## Studio
@@ -20,6 +20,7 @@ Diseño y desarrollo web, marketing digital, campañas, SEO y contenidos, y auto
 ## Proyectos propios
 
 - **Zezen**: plataforma de entrenamiento para organizar rutinas, registrar actividad y seguir el progreso, solo o junto a un gimnasio. [Conocer Zezen](https://www.zezen.app)
+- **Vivi Pehuajó**: guía local con información útil y actualizada para vivir, visitar y trabajar en Pehuajó. [Visitar Vivi Pehuajó](https://www.vivipehuajo.ar/)
 
 ## Contacto
 

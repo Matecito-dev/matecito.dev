@@ -10,7 +10,7 @@ export interface Project {
   description: string;
   href: string;
   category: string;
-  wordmark: string;
+  wordmark?: string;
   images: ProjectImage[];
 }
 
@@ -48,6 +48,21 @@ export const PROJECTS: Project[] = [
         src: "/proyectos/zezen/quick-actions.webp",
         alt: "Acciones rápidas de Zezen para elegir una rutina, registrar actividad o buscar un gimnasio",
         caption: "Elegí cómo querés moverte.",
+      },
+    ],
+  },
+  {
+    id: "vivi-pehuajo",
+    title: "Vivi Pehuajó",
+    description:
+      "Una guía local con información útil y actualizada para vivir, visitar y trabajar en Pehuajó. Reúne agenda, comercios y contenidos por tema, con fuentes claras.",
+    href: "https://www.vivipehuajo.ar/",
+    category: "Guía local · Pehuajó",
+    images: [
+      {
+        src: "/proyectos/vivi-pehuajo/emblema.webp",
+        alt: "Emblema de Vivi Pehuajó con la iglesia, los campos y un camino al atardecer",
+        caption: "Pehuajó, todo más cerca.",
       },
     ],
   },

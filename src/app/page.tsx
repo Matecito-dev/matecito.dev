@@ -38,7 +38,7 @@ const AREAS = [
     name: "Proyectos",
     eyebrow: "Proyectos propios",
     description:
-      "Productos e ideas que desarrollamos desde Matecito. Hoy, conocé Zezen.",
+      "Productos e ideas que desarrollamos desde Matecito. Conocé Zezen y Vivi Pehuajó.",
     href: "/proyectos",
     action: "Ver los proyectos",
     icon: Rocket,

@@ -26,7 +26,7 @@ Abrí [http://localhost:3000](http://localhost:3000).
 | `/studio` | Resumen de servicios digitales |
 | `/landing-pages` | Servicio, precio, alcance y preguntas frecuentes |
 | `/commerce` | Presentación del área, en preparación |
-| `/proyectos` | Proyectos propios de Matecito, hoy Zezen |
+| `/proyectos` | Proyectos propios de Matecito: Zezen y Vivi Pehuajó |
 | `/privacidad` | Políticas de privacidad de las aplicaciones |
 
 La ruta anterior `/labs` redirige a la portada.

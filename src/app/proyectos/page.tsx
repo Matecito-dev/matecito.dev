@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Proyectos propios",
   description:
-    "Conocé los productos y proyectos que creamos en Matecito. Hoy: Zezen, una plataforma para entrenar y seguir tu progreso.",
+    "Conocé los proyectos que creamos en Matecito: Zezen, plataforma de entrenamiento, y Vivi Pehuajó, guía local de la ciudad.",
   path: "/proyectos",
 });
 
@@ -38,22 +38,30 @@ export default function ProjectsPage() {
                   <p className="section-label mb-6 text-accent">
                     Proyecto {String(index + 1).padStart(2, "0")} · {project.category}
                   </p>
-                  <div className="relative mb-6 h-10 w-40">
-                    <Image
-                      src={project.wordmark}
-                      alt={`${project.title} — identidad del proyecto`}
-                      fill
-                      sizes="160px"
-                      className="object-contain object-left"
-                      priority={index === 0}
-                    />
-                  </div>
-                  <h2
-                    id={`${project.id}-title`}
-                    className="sr-only"
-                  >
-                    {project.title}
-                  </h2>
+                  {project.wordmark ? (
+                    <>
+                      <div className="relative mb-6 h-10 w-40">
+                        <Image
+                          src={project.wordmark}
+                          alt={`${project.title} — identidad del proyecto`}
+                          fill
+                          sizes="160px"
+                          className="object-contain object-left"
+                          priority={index === 0}
+                        />
+                      </div>
+                      <h2 id={`${project.id}-title`} className="sr-only">
+                        {project.title}
+                      </h2>
+                    </>
+                  ) : (
+                    <h2
+                      id={`${project.id}-title`}
+                      className="mb-6 max-w-2xl text-[clamp(2.5rem,5vw,4rem)] font-semibold leading-[0.98] tracking-[-0.06em] text-ink"
+                    >
+                      {project.title}
+                    </h2>
+                  )}
                   <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">
                     {project.description}
                   </p>
