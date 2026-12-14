@@ -1,18 +1,14 @@
-import Link from "next/link";
-import { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { WHATSAPP_DISPLAY_NUMBER } from "@/lib/content";
 
-export const metadata: Metadata = pageMetadata({
-  title: "Privacidad",
-  description:
-    "Política de privacidad de las aplicaciones y proyectos de Matecito.",
-  path: "/privacidad",
-});
+export const metadata = pageMetadata("/privacidad");
 
 const apps = [
   {
     name: "ILoveMP3",
-    description: "Reproductor de música local con radio social y descarga de audio.",
+    description:
+      "Reproductor de música local con radio social y descarga de audio. Esta sección de privacidad aplica solo a ILoveMP3.",
     sections: [
       {
         title: "Datos que recopilamos",
@@ -36,12 +32,33 @@ const apps = [
   },
 ];
 
+const websiteSections = [
+  {
+    title: "Analítica del sitio",
+    content:
+      "Matecito.dev usa Google Analytics 4 para entender el uso general del sitio. La herramienta puede procesar datos técnicos del navegador y del dispositivo, páginas visitadas e interacciones con el sitio. Matecito.dev no tiene registro de cuentas ni formularios propios.",
+  },
+  {
+    title: "Contacto por WhatsApp",
+    content:
+      "Los botones de contacto abren WhatsApp. Si elegís enviar un mensaje, WhatsApp procesa tu número y el contenido de la conversación según sus propias políticas. Matecito usa la consulta para responderte.",
+  },
+  {
+    title: "Productos y aplicaciones",
+    content:
+      "El uso de Stockcito, Zezen, Vivi Pehuajó u otras aplicaciones puede implicar datos y finalidades diferentes a los de este sitio. Esta página describe únicamente Matecito.dev y no reemplaza la política de privacidad que corresponda a cada producto.",
+  },
+];
+
 function renderContent(content: string) {
   return content.split("\n").map((line, i) => {
     if (!line.trim()) return null;
     const parts = line.split(/\*\*(.*?)\*\*/g);
     return (
-      <p key={i} className="mt-2 text-sm leading-relaxed text-ink-muted first:mt-0">
+      <p
+        key={i}
+        className="mt-2 text-sm leading-relaxed text-ink-muted first:mt-0"
+      >
         {parts.map((part, j) =>
           j % 2 === 1 ? (
             <strong key={j} className="font-semibold text-ink">
@@ -49,77 +66,73 @@ function renderContent(content: string) {
             </strong>
           ) : (
             part
-          )
+          ),
         )}
       </p>
     );
   });
 }
 
-export default function PrivacidadPage() {
+export default function Privacy() {
+  const groups = [
+    {
+      name: "Matecito.dev",
+      description: "Analítica y canales de contacto del sitio.",
+      sections: websiteSections,
+    },
+    ...apps,
+    {
+      name: "Disposiciones generales",
+      description: "",
+      sections: [
+        {
+          title: "Contacto",
+          content: `Consultas sobre esta política: por WhatsApp al ${WHATSAPP_DISPLAY_NUMBER}.`,
+        },
+        {
+          title: "Menores",
+          content: "ILoveMP3 no está dirigida a menores de 13 años.",
+        },
+        {
+          title: "Cambios",
+          content:
+            "Podemos actualizar esta política. Los cambios relevantes se comunicarán por la app o el sitio.",
+        },
+      ],
+    },
+  ];
   return (
-    <>
-      <section className="border-b border-line bg-surface">
-        <div className="page-wrap py-16 md:py-20">
-          <Link href="/" className="mb-6 inline-block font-mono text-xs font-semibold uppercase tracking-[0.12em] text-accent">
-            ← Inicio
-          </Link>
-          <p className="section-label mb-4 text-accent">Legal · Matecito</p>
-          <h1 className="text-[clamp(3rem,7vw,5rem)] font-semibold leading-none tracking-[-0.05em] text-ink">Privacidad</h1>
-          <p className="mt-5 max-w-2xl text-sm text-ink-muted">
-            Última actualización:{" "}
-            {new Date().toLocaleDateString("es-AR", { year: "numeric", month: "long", day: "numeric" })}
-          </p>
-        </div>
+    <div className="wrap">
+      <JsonLd path="/privacidad" />
+      <section className="intro">
+        <p className="label">Actualizado el 11 de diciembre de 2026</p>
+        <h1 data-enter>
+          Privacidad<em>.</em>
+        </h1>
       </section>
-
-      <section className="page-wrap py-16">
-        <div className="max-w-3xl space-y-16">
-          {apps.map((app) => (
-            <div key={app.name}>
-              <h2 className="border-b border-line pb-3 text-2xl font-semibold tracking-tight text-ink">{app.name}</h2>
-              <p className="mt-2 text-sm text-ink-muted">{app.description}</p>
-              <div className="mt-8 space-y-8">
-                {app.sections.map((section) => (
-                  <div key={section.title}>
-                    <h3 className="section-label mb-3">{section.title}</h3>
-                    <div className="border-l-2 border-accent bg-paper-warm px-5 py-5">
-                      {renderContent(section.content)}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+      <div className="legal">
+        <nav aria-label="Índice">
+          {groups.map((g, i) => (
+            <a key={g.name} href={"#parte-" + i}>
+              {g.name}
+            </a>
           ))}
-
-          <div>
-            <h2 className="text-2xl font-bold text-ink">Disposiciones generales</h2>
-            <div className="mt-8 space-y-6">
-              {[
-                {
-                  title: "Contacto",
-                  content: "Consultas sobre esta política: a través del sitio matecito.dev.",
-                },
-                {
-                  title: "Menores",
-                  content: "Nuestras apps no están dirigidas a menores de 13 años.",
-                },
-                {
-                  title: "Cambios",
-                  content: "Podemos actualizar esta política. Los cambios relevantes se comunicarán por la app o el sitio.",
-                },
-              ].map((item) => (
-                <div key={item.title}>
-                  <h3 className="section-label mb-3">{item.title}</h3>
-                  <div className="border-l-2 border-line-strong bg-paper-warm px-5 py-5">
-                    <p className="text-sm leading-relaxed text-ink-muted">{item.content}</p>
-                  </div>
+        </nav>
+        <div>
+          {groups.map((g, i) => (
+            <section key={g.name} id={"parte-" + i}>
+              <h2>{g.name}</h2>
+              <p>{g.description}</p>
+              {g.sections.map((s) => (
+                <div key={s.title}>
+                  <h3>{s.title}</h3>
+                  {renderContent(s.content)}
                 </div>
               ))}
-            </div>
-          </div>
+            </section>
+          ))}
         </div>
-      </section>
-    </>
+      </div>
+    </div>
   );
 }

@@ -1,51 +1,47 @@
 # Matecito — Contexto del sitio
 
-> Creamos. Lanzamos. Hacemos crecer. Servicios, productos y proyectos desde Pergamino, Buenos Aires, Argentina.
+> Un estudio independiente que crea software propio y acompaña a negocios con servicios digitales desde Pergamino, Buenos Aires, Argentina.
 
-Matecito es la marca principal. `matecito.dev` es su dominio y reúne tres áreas: Studio, Commerce y Proyectos.
-
-## Áreas
-
-### Studio
-
-Servicios digitales para profesionales, comercios y emprendimientos: diseño y desarrollo web, marketing digital, campañas publicitarias, SEO y contenidos, y automatizaciones.
-
-La oferta detallada de landing pages comienza en **$50.000 ARS** e incluye una página responsive, estructura orientada a conversión, SEO base, integración con WhatsApp y publicación en Vercel. Los servicios adicionales se cotizan según el alcance.
-
-### Commerce
-
-Área en preparación para explorar productos y comercio online. Actualmente no hay catálogo ni productos anunciados.
-
-### Proyectos propios
-
-- **Zezen** (`https://www.zezen.app`): plataforma de entrenamiento para organizar rutinas, registrar actividad y seguir el progreso, solo o junto a un gimnasio.
-- **Vivi Pehuajó** (`https://www.vivipehuajo.ar/`): guía local con información útil y actualizada para vivir, visitar y trabajar en Pehuajó; reúne agenda, comercios y contenidos por tema, con fuentes claras.
+El dominio canónico del sitio es https://www.matecito.dev. Matecito es la marca paraguas de Matecito Studio, Stockcito, Zezen y Vivi Pehuajó. Cada marca se comunica con su propio público y producto.
 
 ## Estructura del sitio
 
 | Ruta | Descripción |
-|------|-------------|
-| `/` | Presentación de Matecito y las tres áreas |
-| `/studio` | Resumen de los servicios digitales |
+|---|---|
+| `/` | Matecito Studio y proyectos propios |
+| `/studio` | Servicios digitales para profesionales, comercios y emprendimientos |
 | `/landing-pages` | Oferta, alcance, proceso y preguntas frecuentes |
-| `/commerce` | Presentación de Commerce, en preparación |
-| `/proyectos` | Proyectos propios de Matecito: Zezen y Vivi Pehuajó |
-| `/privacidad` | Políticas de privacidad de las aplicaciones |
+| `/proyectos` | Vivi Pehuajó, Stockcito y Zezen |
+| `/privacidad` | Analítica de Matecito.dev y referencia a políticas propias de cada aplicación |
 
-## Contacto
 
-- WhatsApp: +54 2477 699586
+## Matecito Studio
+
+Servicios digitales desde Pergamino: diseño y desarrollo web, marketing digital, campañas, SEO, contenidos y automatizaciones. La página de landing pages publica un precio de referencia de **$50.000 ARS**; se debe confirmar disponibilidad y vigencia con Matecito antes de contratar. La oferta explica que el dominio y los servicios pagos de terceros se abonan por separado.
+
+## Productos propios
+
+- **Stockcito** (en producción) (`https://www.stockcito.com/`): sistema de gestión comercial para comercios argentinos. Reúne punto de venta, control de inventario y tienda online para conectar las ventas con el stock.
+- **Zezen** (en desarrollo) (`https://www.zezen.app/`): plataforma de entrenamiento para organizar rutinas, registrar actividad y seguir el progreso individual o junto a un gimnasio.
+
+## Proyecto local
+
+- **Vivi Pehuajó** (en producción) (`https://www.vivipehuajo.ar/`): plataforma local para vivir, visitar y trabajar en Pehuajó. Reúne agenda, comercios, empleos e información útil; las fichas muestran fuentes y fecha de revisión, y los aportes de la comunidad pasan por revisión.
+
+## Contacto y ubicación
+
+- WhatsApp: +54 9 11 2402-5239 (`https://wa.me/5491124025239`)
 - Ubicación: Pergamino, Buenos Aires, Argentina
-- Sitio: https://matecito.dev
+- Sitio: https://www.matecito.dev
 
-## Stack del sitio
+## Privacidad del sitio
 
-- **Framework:** Next.js 16 (App Router)
-- **Estilos:** Tailwind CSS 4
-- **Deploy:** Vercel
-- **Analytics:** Google Analytics (G-0Z1TBB6SX2)
+Matecito.dev usa Google Analytics 4 para estadísticas de uso. Los botones de contacto abren WhatsApp. El uso de cada producto puede tener sus propias prácticas y políticas de privacidad; consultar las que se publican dentro de cada producto.
 
-## Repositorio
+## Stack y repositorio
 
-- GitHub: https://github.com/Matecito-dev/matecito.dev
-- Organización: Matecito-dev
+- Next.js App Router y TypeScript
+- Tailwind CSS
+- Deploy del sitio en Vercel
+- Repositorio: https://github.com/Matecito-dev/matecito.dev
+- Organización: https://github.com/Matecito-dev

@@ -1,7 +1,7 @@
 # Matecito
 
-Sitio de **Matecito**, una marca independiente que crea, lanza y hace crecer servicios,
-productos y proyectos desde Pergamino, Argentina. El sitio vive en `matecito.dev`.
+Sitio de **Matecito**, la marca paraguas de un estudio independiente que crea productos
+digitales y proyectos locales desde Pergamino, Argentina. El sitio vive en `www.matecito.dev`.
 
 ## Stack
 
@@ -22,14 +22,13 @@ Abrí [http://localhost:3000](http://localhost:3000).
 
 | Ruta | Descripción |
 |------|-------------|
-| `/` | Marca Matecito y sus áreas Studio, Commerce y Proyectos |
+| `/` | Matecito Studio y proyectos propios |
 | `/studio` | Resumen de servicios digitales |
 | `/landing-pages` | Servicio, precio, alcance y preguntas frecuentes |
-| `/commerce` | Presentación del área, en preparación |
-| `/proyectos` | Proyectos propios de Matecito: Zezen y Vivi Pehuajó |
+| `/proyectos` | Vivi Pehuajó, Stockcito y Zezen |
 | `/privacidad` | Políticas de privacidad de las aplicaciones |
 
-La ruta anterior `/labs` redirige a la portada.
+Las rutas anteriores `/productos` y `/commerce` redirigen a `/proyectos`. La ruta `/labs` redirige a la portada.
 
 ## Deploy
 

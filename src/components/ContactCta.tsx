@@ -1,4 +1,4 @@
-import { WHATSAPP_URL } from "@/lib/content";
+import { WHATSAPP_DISPLAY_NUMBER, WHATSAPP_URL } from "@/lib/content";
 
 function WhatsAppIcon({ className }: { className?: string }) {
   return (
@@ -15,14 +15,16 @@ function WhatsAppIcon({ className }: { className?: string }) {
 
 export function WhatsAppButton({
   className = "",
+  href = WHATSAPP_URL,
   children = "Escribinos por WhatsApp",
 }: {
   className?: string;
+  href?: string;
   children?: React.ReactNode;
 }) {
   return (
     <a
-      href={WHATSAPP_URL}
+      href={href}
       target="_blank"
       rel="noopener noreferrer"
       className={`btn-whatsapp ${className}`}
@@ -35,26 +37,15 @@ export function WhatsAppButton({
 
 export function ContactCta() {
   return (
-    <section className="border-t border-line bg-surface">
-      <div className="page-wrap grid gap-9 py-16 md:grid-cols-[1.2fr_0.8fr] md:items-center md:py-20">
+    <section id="contacto" className="contact">
+      <div className="wrap split">
         <div>
-          <p className="section-label mb-4 text-accent">
-            Contacto · Matecito
-          </p>
-          <h2 className="max-w-2xl text-[clamp(2rem,5vw,3.25rem)] font-semibold leading-tight tracking-tight text-ink">
-            ¿Lo hacemos
-            {" "}<span className="text-accent">realidad?</span>
-          </h2>
-          <p className="mt-5 max-w-lg text-base leading-relaxed text-ink-muted">
-            Escribinos por WhatsApp para conversar sobre servicios de Studio, una colaboración
-            o cualquiera de las ideas que estamos construyendo en Matecito.
-          </p>
+          <p className="label">Contacto</p>
+          <h2>¿Charlamos?</h2>
         </div>
-        <div className="flex flex-col gap-4 md:items-end">
+        <div>
           <WhatsAppButton />
-          <p className="font-mono text-xs text-ink-faint md:text-right">
-            +54 2477 699586 · Pergamino, AR
-          </p>
+          <p className="phone">{WHATSAPP_DISPLAY_NUMBER}</p>
         </div>
       </div>
     </section>
